@@ -125,7 +125,7 @@ export default function FAQ() {
             Não encontrou sua resposta?
           </p>
           <a
-            href="https://wa.me/5511969545737?text=Olá,%20tenho%20uma%20dúvida%20sobre%20desenvolvimento%20web"
+            href="https://wa.me/5571988883823?text=Olá,%20tenho%20uma%20dúvida%20sobre%20desenvolvimento%20web"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-500 hover:to-violet-500 text-white font-bold px-6 py-3 rounded-xl transition-all"
