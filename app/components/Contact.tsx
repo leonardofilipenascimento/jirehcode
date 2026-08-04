@@ -7,8 +7,8 @@ const contactOptions = [
       </svg>
     ),
     label: "WhatsApp",
-    value: "(71) 9 8888-3823",
-    href: "https://wa.me/5571988883823?text=Olá,%20gostaria%20de%20um%20orçamento",
+    value: "(71) 9 8301-7541",
+    href: "https://wa.me/5571983017541?text=Olá,%20gostaria%20de%20um%20orçamento",
     gradient: "from-green-500 to-emerald-500",
     cta: "Iniciar conversa",
   },
@@ -98,7 +98,7 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
-                href="https://wa.me/5571988883823?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20para%20meu%20projeto"
+                href="https://wa.me/5571983017541?text=Olá,%20gostaria%20de%20solicitar%20um%20orçamento%20para%20meu%20projeto"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-500 hover:to-violet-500 text-white font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg shadow-blue-500/20"

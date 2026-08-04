@@ -5,7 +5,7 @@ export const localBusinessSchema = {
   description:
     "Desenvolvimento de sites, landing pages, sites institucionais e sistemas web sob medida em Salvador, Bahia. Transformamos ideias em tecnologia.",
   url: "https://jirehcode.com.br",
-  telephone: "+55-71-98888-3823",
+  telephone: "+55-71-98301-7541",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Salvador",
@@ -30,7 +30,7 @@ export const localBusinessSchema = {
   sameAs: [
     "https://instagram.com/jirehcode",
     "https://github.com/jirehcode",
-    "https://wa.me/5571988883823",
+    "https://wa.me/5571983017541",
   ],
 };
 

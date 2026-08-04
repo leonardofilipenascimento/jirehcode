@@ -1,13 +1,14 @@
 "use client";
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 const navLinks = [
-  { href: "#servicos", label: "Serviços" },
-  { href: "#sobre", label: "Sobre" },
-  { href: "#portfolio", label: "Portfólio" },
-  { href: "#processo", label: "Processo" },
-  { href: "#contato", label: "Contato" },
+  { href: "/#servicos", label: "Serviços" },
+  { href: "/#sobre", label: "Sobre" },
+  { href: "/#portfolio", label: "Portfólio" },
+  { href: "/#processo", label: "Processo" },
+  { href: "/#contato", label: "Contato" },
 ];
 
 export default function Header() {
@@ -32,7 +33,7 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
 
           {/* Logo area */}
-          <a href="/" aria-label="JirehCode – Ir para início">
+          <Link href="/" aria-label="JirehCode – Ir para início">
             <Image
               src="/JirehCode.png"
               alt="JirehCode"
@@ -41,7 +42,7 @@ export default function Header() {
               className="rounded-xl w-9 h-9 sm:w-11 sm:h-11"
               priority
             />
-          </a>
+          </Link>
 
           {/* Desktop Nav */}
           <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-6">
@@ -57,12 +58,12 @@ export default function Header() {
           </nav>
 
           {/* CTA */}
-          <a
-            href="#contato"
+          <Link
+            href="/#contato"
             className="hidden md:inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-violet-600 hover:from-blue-500 hover:to-violet-500 text-white text-sm font-bold px-5 py-2.5 rounded-xl transition-all hover:shadow-lg hover:shadow-blue-500/25"
           >
             Solicitar orçamento
-          </a>
+          </Link>
 
           {/* Mobile button */}
           <button
@@ -100,13 +101,13 @@ export default function Header() {
               {link.label}
             </a>
           ))}
-          <a
-            href="#contato"
+          <Link
+            href="/#contato"
             className="mt-2 inline-flex items-center justify-center bg-gradient-to-r from-blue-600 to-violet-600 text-white text-sm font-bold px-4 py-2.5 rounded-xl"
             onClick={() => setMenuOpen(false)}
           >
             Solicitar orçamento
-          </a>
+          </Link>
         </nav>
       )}
     </header>
