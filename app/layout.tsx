@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 import { localBusinessSchema, websiteSchema, faqSchema } from "./lib/structured-data";
 
@@ -104,6 +105,7 @@ export default function RootLayout({
         />
       </head>
       <body className={`${inter.className} antialiased`}>{children}</body>
+      <GoogleAnalytics gaId="G-VEEG8W9PTG" />
     </html>
   );
 }
